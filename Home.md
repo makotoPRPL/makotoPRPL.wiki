@@ -1,3 +1,3 @@
 Welcome to the makotoPRPL wiki!
-# hello PRPL
+# hello members of PRPL.
 
